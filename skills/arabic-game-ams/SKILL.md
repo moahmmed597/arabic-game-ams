@@ -47,7 +47,7 @@ description: AMS للألعاب. ترجمة نصوص الألعاب إلى عر�
   المحفوظ في `learned_terms.json`: مصطلحات تدخل `TERMS`، وعبارات «تجنّب ← استعمل» ينبّه عليها `check`.
 - **لعبة من سلسلة معروفة:** شغّل `style-ref` على تعريبها الموجود أولاً، حتى لو كان ضعيفاً: مصطلحات العالم
   الراسخة عند اللاعبين (Witcher = «ويتشر») تُؤخذ منه، والأسلوب من هذه المهارة.
-  حزم جاهزة (مصطلحات وأسماء فقط): `gams.py style-ref --pack control|witcher3|eldenring --work <dir>`.
+  حزم جاهزة متعلَّمة من تعريبات رسمية وبشرية: `gams.py style-ref --pack control|witcher3|eldenring|lol|valorant|fortnite|minecraft|celeste --work <dir>`.
   ولسلسلة أخرى: احفظ `style_ref.json` في `data/franchises/<الاسم>.json` ثم `--pack <الاسم>` (أدوات الاستخراج في `tools/` بالمستودع). `style-ref` يلتقط أيضاً المصطلحات التي لا تأتي إلا داخل الجمل (Object of Power ← «أداة طاقة»).
 - **شخصية اللاعب:** في `characters_dossier.json` املأ `_player` (مثل Control: جيسي، F). عندها يظهر سطر `PLAYER`
   في كل دفعة، و«you» غير المحددة في كلام الآخرين تُخاطَب بجنسه. اتركه فارغاً إذا كان اللاعب يختار جنسه.

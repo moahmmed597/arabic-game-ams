@@ -53,8 +53,16 @@
 ### Codex أو أي وكيل آخر
 ضع المجلد في مشروعك، وقل للوكيل: «اقرأ `skills/arabic-game-ams/SKILL.md` واتبعه».
 
-### أو ببساطة
-أرسل رابط هذا المستودع لوكيلك وقل له: «ثبّت هذه المهارة».
+### أو ببساطة: رسالة واحدة
+انسخ هذه وأرسلها لوكيلك (Antigravity أو Claude Code أو غيره):
+```
+ثبّت مهارة arabic-game-ams من https://github.com/moahmmed597/arabic-game-ams
+انسخ مجلد skills/arabic-game-ams إلى مجلد المهارات في بيئتك، والوكيلين من agents/ إلى مجلد الوكلاء،
+ثم شغّل gams.py doctor، واقرأ SKILL.md والدستور، وأخبرني بالعربية حين تكون جاهزاً.
+```
+
+**تبي المنظومة كاملة؟** (الدستور، كل المهارات والوكلاء، اكتشاف المحركات، أداة التثبيت):
+[moahmmed597/taarib-7m](https://github.com/moahmmed597/taarib-7m)، وفيها رسالة تثبيت جاهزة بالطريقة نفسها.
 
 تحقق: `python skills/arabic-game-ams/scripts/gams.py doctor`
 

@@ -2,4 +2,3 @@ __pycache__/
 *.pyc
 work/
 *.jsonl
-skills/arabic-game-ams/data/franchises/*.json
